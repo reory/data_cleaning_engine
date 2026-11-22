@@ -128,7 +128,7 @@ data_cleaning_engine/
 ### Clone the repository:
 
 ```bash
-git clone https://github.com/reory/data-cleaning-engine.git
+git clone https://github.com/reory/data_cleaning_engine.git
 cd data_cleaning_engine
 ```
 

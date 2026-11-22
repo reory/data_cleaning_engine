@@ -1,9 +1,8 @@
 # Property-based tests for address cleaning behaviour.
 
+from data_cleaner.cleaning import clean_address
 from hypothesis import given
 from hypothesis.strategies import text
-
-from data_cleaner.cleaning import clean_address
 
 
 @given(text())  # generate arbitrary strings for fuzz testing.

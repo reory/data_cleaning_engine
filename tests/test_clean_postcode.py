@@ -1,7 +1,6 @@
+from data_cleaner.cleaning import clean_postcode
 from hypothesis import given
 from hypothesis.strategies import text
-
-from data_cleaner.cleaning import clean_postcode
 
 
 @given(text())

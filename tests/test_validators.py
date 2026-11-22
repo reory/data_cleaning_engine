@@ -1,9 +1,6 @@
 # Property‑based tests for all data validators, ensuring they return booleans,
 # behave consistently, and remain stable under repeated evaluation.
 
-from hypothesis import given
-from hypothesis.strategies import text
-
 from data_cleaner.validators import (
     is_valid_address,
     is_valid_email,
@@ -11,6 +8,8 @@ from data_cleaner.validators import (
     is_valid_phone,
     is_valid_postcode,
 )
+from hypothesis import given
+from hypothesis.strategies import text
 
 
 @given(text())
