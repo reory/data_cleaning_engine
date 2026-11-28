@@ -34,7 +34,12 @@ with open(input_file, newline="", encoding="utf-8") as infile, open(
 ) as outfile:
 
     reader = csv.DictReader(infile)
-    writer = csv.DictWriter(outfile, fieldnames=reader.fieldnames)
+    fieldnames = reader.fieldnames
+
+    if fieldnames is None:
+        raise ValueError("CSV file is missing a header row")
+
+    writer = csv.DictWriter(outfile, fieldnames=fieldnames)
     writer.writeheader()
 
     # Iterate through each input row

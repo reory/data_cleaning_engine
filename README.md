@@ -210,7 +210,7 @@ This project uses **Hypothesis** for property‑based testing.
 ### Run the full test suite:
 
 ```bash
-pytest -q
+pytest
 ```
 
 - Hypothesis automatically generates thousands of random inputs to validate:
